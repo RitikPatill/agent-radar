@@ -1,0 +1,25 @@
+.env
+.env.*
+*.pyc
+*.pyo
+__pycache__/
+.venv/
+venv/
+
+# Local-only state (these now live in %LOCALAPPDATA%\autodev anyway, but
+# defense-in-depth in case anyone runs with the old paths).
+data/
+workspace/
+drafts/
+logs/
+*.db
+*.db-wal
+*.db-shm
+
+# Migration leftover marker.
+_MIGRATED.txt
+
+# IDE noise.
+.vscode/
+.idea/
+*.swp
